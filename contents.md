@@ -1,1 +1,1 @@
-# contents ß
+# contents
